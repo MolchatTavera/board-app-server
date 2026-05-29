@@ -10,7 +10,7 @@ import org.jetbrains.exposed.sql.transactions.transaction
 
 object DatabaseFactory {
     fun init() {
-        val jdbcUrl = System.getenv("DB_URL") ?: "jdbc:postgresql://localhost:5432/board_app"
+        val jdbcUrl = System.getenv("DB_URL") ?: "jdbc:postgresql://localhost:5433/board_app"
         val user = System.getenv("DB_USER") ?: "board_user"
         val password = System.getenv("DB_PASSWORD") ?: "board_password"
 
